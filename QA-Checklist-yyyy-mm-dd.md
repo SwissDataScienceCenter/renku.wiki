@@ -1,5 +1,3 @@
-# QA Checklist <yyyy-mm-dd>
-
 Name: <Name>
 
 Renku helm chart version: <0.25.0>
