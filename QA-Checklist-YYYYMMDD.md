@@ -1,4 +1,4 @@
-Name: <Name>
+Name(s): <Name>
 
 Renku helm chart version: <0.25.0>
 
