@@ -9,5 +9,5 @@ For all other possible contributors to the Renku platform which are not employed
 The copyright notice shall be added to the code as described in the [following page](https://www.apache.org/licenses/LICENSE-2.0).
 
 * [CLA for corporations](files/SDSC_Contributor_License_Agreement_v1.0.docx)
-* [CLA for inidviduals](files/SDSC_Inividual_Contributor_License_Agreement_v1.0.docx)
+* [CLA for individuals](https://github.com/user-attachments/files/34637296/SDSC_Individual_Contributor_License_Agreement_v1_0.docx)
 
